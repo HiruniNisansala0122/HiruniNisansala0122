@@ -29,3 +29,6 @@
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HiruniNisansala0122&show_icons=true&theme=tokyonight)
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=HiruniNisansala0122&theme=tokyonight)
