@@ -75,24 +75,25 @@ CI/CD and Full-Stack Development.
 
 
 ---
-
 ## 🚀 Featured Projects
 
 ### 🌐 Application Development
 
-| Project | Category |
-|---------|----------|
-| Smart Complaint Management System | Application Development |
-| LankaExplora | Application Development |
-| Smart West | Application Development |
+| Project | Technologies |
+|---------|--------------|
+| [Smart Complaint Management System](https://github.com/HiruniNisansala0122/SCMS) | JavaScript |
+| [Lanka Explorer](https://github.com/HiruniNisansala0122/lanka-explorer) | HTML |
 
 ### ⚙️ DevOps & Automation
 
-| Project | Technologies |
-|---------|--------------|
-| [Linux Server Health Check](https://github.com/HiruniNisansala0122/linux-server-health-check) | Linux, Bash |
-| GitHub Actions Demo | GitHub Actions |
-| Docker Web App | Docker |
+| Project | Technologies | Description |
+|---------|--------------|-------------|
+| [Linux Server Health Check](https://github.com/HiruniNisansala0122/linux-server-health-check) | Linux, Bash | Monitor CPU, memory and disk usage |
+| [Docker Web App](https://github.com/HiruniNisansala0122/docker-web-app) | Docker, HTML | Containerized web application |
+| [GitHub Actions Demo](https://github.com/HiruniNisansala0122/github-actions-demo) | Python, GitHub Actions | GitHub Actions automation demo |
+
+---
+
 ---
 
 ## 📊 GitHub Statistics
