@@ -104,11 +104,7 @@ CI/CD and Full-Stack Development.
 
 ---
 
-## 📈 GitHub Activity
 
-
-[![Hiruni's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HiruniNisansala0122&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true)](https://github.com/HiruniNisansala0122)
----
 
 ## 🤝 Connect With Me
 
